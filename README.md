@@ -1,35 +1,44 @@
 # 🛍️ StyleUp – Modern E-Commerce Website  
 
-Welcome to **StyleUp**, a fully responsive and feature-rich **E-Commerce Website** built to deliver a seamless online shopping experience 👗💻.  
-This project showcases elegant design, efficient web structure, and clean front-end development — ideal for learning and scaling modern e-commerce solutions.
+Welcome to **StyleUp**, a fully responsive and visually appealing **E-Commerce Website** designed to provide users with a smooth online shopping experience 👕💻.  
+From stylish layouts to secure authentication, this project reflects professional front-end design and real-world e-commerce functionalities.
 
 ---
 
-## 🚀 Features
+## 🚀 Features  
 
-✨ **Beautiful UI/UX** – Clean, minimal, and mobile-friendly interface.  
-🛒 **Product Showcase** – Browse, view, and filter a wide range of products easily.  
-🔍 **Smart Search & Filters** – Quickly find what you need.  
-💳 **Cart & Checkout** – Add, remove, and purchase products securely.  
-📱 **Responsive Design** – Optimized for desktops, tablets, and mobiles.  
-⚡ **Fast Loading** – Lightweight assets and optimized layout for better performance.
+✨ **Attractive UI/UX** – Elegant design with interactive components and a clean interface.  
+🛒 **Smart Shopping Flow** – Browse products, add to cart, and proceed to checkout seamlessly.  
+🔐 **User Authentication** – Secure Sign-In and Sign-Up pages for users.  
+💳 **Payment Offers** – Includes promotional banners and discount visuals.  
+📱 **Responsive Design** – Optimized for all screen sizes (desktop, tablet, mobile).  
+⚡ **High Performance** – Lightweight, optimized assets for quick loading.  
 
 ---
 
-## 🧠 Tech Stack
+## 🧠 Tech Stack  
 
 | Technology | Description |
 |-------------|-------------|
-| 🌐 **HTML5** | Structure and semantic layout |
-| 🎨 **CSS3** / **Bootstrap** | Styling and responsive design |
-| 💡 **JavaScript (ES6)** | Interactivity and DOM handling |
-| 🧩 **JSON / Local Storage** | Manage cart and user sessions |
-| ⚙️ **GitHub Pages / Netlify** | Hosting & deployment |
+| 🌐 **HTML5** | Semantic structure and layout |
+| 🎨 **CSS3 / Bootstrap** | Styling and responsive components |
+| 💡 **JavaScript (ES6)** | Dynamic interactivity and DOM handling |
+| 💾 **Local Storage** | Store user/cart data locally |
+| 🚀 **GitHub Pages / Netlify** | Deployment and hosting |
 
 ---
 
-## 📸 Project Preview
+## 📸 Example Layout of Project  
 
-> 🖼️ *Add your live project screenshots or demo GIFs here!*
+> Below are sample screens from the live **StyleUp E-Commerce Website** showcasing the homepage and sign-in page 👇  
 
-Example layout:
+### 🏠 Homepage Preview  
+![Home Page Screenshot](https://files.oaiusercontent.com/file-5e41fc8d-5a97-483e-a45e-89a358ee4c83.png)
+
+### 🔐 Sign-In Page Preview  
+![Sign In Screenshot](https://files.oaiusercontent.com/file-3330853e-9948-417b-86f0-39685726c148.png)
+
+---
+
+## 🧭 Folder Structure  
+
